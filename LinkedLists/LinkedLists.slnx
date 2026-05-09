@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DoubleList/DoubleList.csproj" Id="ba030169-782a-49a9-a701-eca6a62ad1f6" />
+  <Project Path="LinkedLists.Console/LinkedLists.Console.csproj" Id="9419b404-d0fb-4003-bd63-32b7a23fa709" />
+  <Project Path="Shared/Shared.csproj" Id="48e0bc4d-c740-4cc0-ab28-e04b660f751d" />
+  <Project Path="SimpleList/SimpleList.csproj" Id="2b660a19-c9e1-4220-b51c-83aa31416892" />
+</Solution>
